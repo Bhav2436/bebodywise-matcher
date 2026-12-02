@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be Bodywise | Skin, Body &amp; Scalp Match</title>
+  <meta name="description" content="Answer a few simple questions about how your skin, body, or scalp feels and get matched to the right Be Bodywise active formula." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Brand Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="https://bebodywise.com" target="_blank" rel="noopener noreferrer" class="brand-lockup" aria-label="Be Bodywise Home">
+          <img src="assets/bebodywise-logo.png" alt="Be Bodywise" class="brand-logo-img" />
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-sub">Skin, Body &amp; Scalp Match</span>
+        </a>
+
+        <div class="header-trust-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+          <span>Dermatologist-Backed Actives</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3-Step Flow Stepper -->
+    <nav class="stepper-bar" aria-label="Skin and Scalp Match Progress">
+      <div class="container">
+        <ol class="stepper-list" id="stepperList">
+          <li class="stepper-item is-active" data-step="1">
+            <span class="step-badge">1</span>
+            <span class="step-label">Choose Goal</span>
+          </li>
+          <li class="stepper-connector" aria-hidden="true"></li>
+          <li class="stepper-item" data-step="2">
+            <span class="step-badge">2</span>
+            <span class="step-label">Your Signs</span>
+          </li>
+          <li class="stepper-connector" aria-hidden="true"></li>
+          <li class="stepper-item" data-step="3">
+            <span class="step-badge">3</span>
+            <span class="step-label">See My Match</span>
+          </li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- Main Interactive Stage -->
+    <main class="main-stage">
+      <div class="container">
+        <!-- STEP 1: Interactive Video Hero Banner + Category Selection -->
+        <section id="step1" class="step-panel is-visible" aria-labelledby="step1Title">
+          <!-- Interactive Auto-Playing Video Showcase Banner -->
+          <div class="video-hero-banner" id="videoHeroBanner">
+            <div class="video-hero-copy">
+              <span class="eyebrow-badge">Quick 60-Second Match</span>
+              <h1 id="step1Title" class="hero-banner-title">Find your exact Be Bodywise formula—no guessing required</h1>
+              <p class="hero-banner-subtitle">
+                Skip the skincare jargon. Watch how our targeted actives apply in seconds, answer a few everyday questions about your signs, and get matched to the right concentration.
+              </p>
+
+              <div class="hero-banner-actions">
+                <a href="#categorySection" class="btn-primary" id="startMatchCta">
+                  Start 60-Sec Match
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>
+                  </svg>
+                </a>
+                <button type="button" class="btn-secondary" id="openFullscreenBtn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/>
+                  </svg>
+                  Full-Screen Preview
+                </button>
+              </div>
+            </div>
+
+            <div class="video-stage-wrap">
+              <div class="video-player-card" id="videoPlayerCard">
+                <video
+                  id="heroVideo"
+                  class="hero-video-el"
+                  src="assets/hero-video.mp4"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="auto"
+                ></video>
+
+                <div class="video-top-overlay">
+                  <span class="video-live-pill">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span>Products &amp; Application</span>
+                  </span>
+                  <div class="video-control-cluster">
+                    <button type="button" class="video-icon-btn" id="toggleMuteBtn" aria-label="Unmute video" title="Mute / Unmute">
+                      <svg id="muteIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                        <line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="video-bottom-overlay">
+                  <div class="video-mini-meta">
+                    <strong>Be Bodywise in Action</strong>
+                    <span>Targeted active formulas designed for clean everyday application.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="categorySection" class="section-heading-row">
+            <h2 class="section-label">Step 1: Choose what you are looking for</h2>
+            <span class="section-hint">Select one category to begin</span>
+          </div>
+
+          <div id="categoryGrid" class="category-grid" role="list"></div>
+        </section>
+
+        <!-- STEP 2: Symptom Questions -->
+        <section id="step2" class="step-panel" aria-labelledby="questionText" hidden>
+          <div class="quiz-container">
+            <div class="quiz-top-bar">
+              <button type="button" id="backBtn" class="btn-back">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 12H5" />
+                  <path d="m12 19-7-7 7-7" />
+                </svg>
+                <span id="backBtnLabel">Back</span>
+              </button>
+
+              <div class="quiz-category-chip" id="quizCategoryChip"></div>
+            </div>
+
+            <div class="progress-wrapper">
+              <div class="progress-meta">
+                <span id="questionCounter" class="progress-count">Question 1 of 4</span>
+                <span id="progressPercent" class="progress-percent">25%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25" id="progressBarTrack">
+                <div class="progress-fill" id="progressFill" style="width: 25%"></div>
+              </div>
+            </div>
+
+            <div class="question-card" id="questionCard">
+              <p class="question-eyebrow">Your Signs</p>
+              <h2 id="questionText" class="question-title"></h2>
+              <p id="questionHelper" class="question-helper"></p>
+
+              <div id="optionsList" class="options-list" role="radiogroup" aria-labelledby="questionText"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- STEP 3: Diagnosis + Live Product Match -->
+        <section id="step3" class="step-panel" aria-labelledby="profileTitle" hidden>
+          <div class="results-container" id="resultsContainer">
+            <!-- Rendered dynamically by app.js -->
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Full-Screen Interactive Video Modal -->
+    <div id="fullscreenVideoModal" class="fullscreen-modal" role="dialog" aria-modal="true" aria-labelledby="modalVideoTitle" hidden>
+      <div class="fullscreen-modal-inner">
+        <div class="fullscreen-modal-bar">
+          <div class="fullscreen-modal-brand">
+            <img src="assets/bebodywise-logo.png" alt="Be Bodywise" class="brand-logo-img is-modal" />
+            <span id="modalVideoTitle" class="fullscreen-modal-title">Products &amp; Application Reel</span>
+          </div>
+          <div class="fullscreen-modal-controls">
+            <button type="button" class="btn-secondary is-compact" id="modalMuteBtn">Unmute</button>
+            <button type="button" class="btn-primary is-compact" id="modalMatchBtn">Start Match →</button>
+            <button type="button" class="modal-close-btn" id="closeFullscreenBtn" aria-label="Close full-screen preview">✕</button>
+          </div>
+        </div>
+        <div class="fullscreen-video-frame">
+          <video
+            id="modalVideo"
+            class="fullscreen-video-el"
+            src="assets/hero-video.mp4"
+            autoplay
+            playsinline
+            muted
+            loop
+          ></video>
+        </div>
+      </div>
+    </div>
+
+    <!-- Clean Consumer Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note">
+          Science-backed personal care by <a href="https://bebodywise.com" target="_blank" rel="noopener noreferrer">Be Bodywise</a>. Recommendations are based on your selected skin, body, or scalp signs—patch test new actives if your skin is very reactive.
+        </p>
+        <a href="https://bebodywise.com/shop/all" target="_blank" rel="noopener noreferrer" class="footer-link">Browse Full Catalog ↗</a>
+      </div>
+    </footer>
+  </div>
+
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
